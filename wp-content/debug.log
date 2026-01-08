@@ -1,0 +1,11 @@
+[25-Sep-2025 08:25:20 UTC] PHP Warning:  require_once(C:\OSPanel\domains\wordpress/wp-content/themes/astra/auth.php): Failed to open stream: No such file or directory in C:\OSPanel\domains\wordpress\wp-content\themes\astra-child\admin-page.php on line 8
+[25-Sep-2025 08:25:20 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'C:\OSPanel\domains\wordpress/wp-content/themes/astra/auth.php' (include_path='.') in C:\OSPanel\domains\wordpress\wp-content\themes\astra-child\admin-page.php:8
+Stack trace:
+#0 C:\OSPanel\domains\wordpress\wp-includes\template-loader.php(106): include()
+#1 C:\OSPanel\domains\wordpress\wp-blog-header.php(19): require_once('C:\\OSPanel\\doma...')
+#2 C:\OSPanel\domains\wordpress\index.php(17): require('C:\\OSPanel\\doma...')
+#3 {main}
+  thrown in C:\OSPanel\domains\wordpress\wp-content\themes\astra-child\admin-page.php on line 8
+[25-Sep-2025 08:26:06 UTC] WordPress database error Table 'newordpress.wp_newscontainers' doesn't exist for query SELECT * FROM wp_newscontainers ORDER BY id DESC made by require('wp-blog-header.php'), require_once('wp-includes/template-loader.php'), include('/themes/astra-child/admin-page.php')
+[25-Sep-2025 08:26:06 UTC] WordPress database error Table 'newordpress.wp_beststudents' doesn't exist for query SELECT * FROM wp_beststudents ORDER BY id DESC made by require('wp-blog-header.php'), require_once('wp-includes/template-loader.php'), include('/themes/astra-child/admin-page.php')
+[25-Sep-2025 08:26:06 UTC] WordPress database error Table 'newordpress.wp_formrequests' doesn't exist for query SELECT * FROM wp_formrequests ORDER BY created_at DESC made by require('wp-blog-header.php'), require_once('wp-includes/template-loader.php'), include('/themes/astra-child/admin-page.php')

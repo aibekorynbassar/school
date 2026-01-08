@@ -1,0 +1,132 @@
+/* Основной контейнер админки */
+.admin-database-page {
+    max-width: auto;
+    padding: 20px;
+    margin: 0 auto;
+    background: #fefefe;
+    color: #222;
+    overflow-y: scroll;
+}
+
+/* Заголовки */
+.admin-database-page h1,
+.admin-database-page h2,
+.admin-database-page h3,
+.admin-database-page th {
+    color: #222;
+}
+
+/* Блок-хедер админки */
+.admin-header {
+    background: #0073aa;
+    color: white;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 5px;
+}
+
+.admin-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logout-link {
+    background: #dc3545;
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 3px;
+}
+
+.logout-link:hover {
+    background: #c82333;
+}
+
+/* Контейнер каждой секции */
+.admin-section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 24px;
+    border-radius: 5px;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.07);
+}
+
+/* Форми для добавления */
+.admin-form input,
+.admin-form textarea {
+    margin: 5px;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    font-size: 14px;
+    width: calc(100% - 18px);
+    box-sizing: border-box;
+}
+
+.admin-form input[type="submit"] {
+    background: #0073aa;
+    color: white;
+    cursor: pointer;
+    padding: 10px 15px;
+    margin-top: 10px;
+}
+
+.admin-form input[type="submit"]:hover {
+    background: #005a87;
+}
+
+/* Таблицы */
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.admin-table th, 
+.admin-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+    vertical-align: top;
+    font-size: 14px;
+}
+
+.admin-table th {
+    background: #f5f5f5;
+    font-weight: bold;
+}
+
+.delete-link {
+    color: #dc3545;
+    text-decoration: none;
+}
+
+.delete-link:hover {
+    text-decoration: underline;
+}
+
+.admin-table th, .admin-table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* Мелкие улучшения адаптивности */
+@media (max-width: 992px) {
+    .admin-database-page {
+        padding: 10px;
+        max-width: 90vw;
+    }
+    .admin-form input,
+    .admin-form textarea {
+        width: 100%;
+    }
+    .admin-header,
+    .admin-info {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

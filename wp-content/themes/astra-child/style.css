@@ -1,0 +1,85 @@
+/*
+ Theme Name:   Astra Child
+ Theme URI:    https://wpastra.com/
+ Description:  Дочерняя тема для Astra
+ Author:       admin
+ Author URI:   https://example.com
+ Template:     astra
+ Version:      1.0.0
+*/
+
+.ast-main-header-wrap.main-header-bar-wrap.is-fixed {
+  /* background: #fff !important;  
+  color: #ff5630; */
+  /* Остальные стили липкости */
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100vw;
+  z-index: 1200;
+  /*
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  border-bottom: 3px solid #ff5630; по желанию: оранжевая линия снизу */
+}
+
+.admin-database-page h1,
+.admin-database-page h2,
+.admin-database-page h3,
+.admin-database-page th {
+    color: #202124 !important; /* Ярко-тёмный для хорошей читаемости */
+}
+
+.site-content {
+  position: relative;
+  min-height: 100vh;
+}
+
+.site-footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 2.5rem;
+}
+
+.admin-database-page{
+  margin: 20px 0;
+  padding: 20px;
+  width: 100%;
+}
+
+#news-containers{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 20px;
+  margin: 20px;
+}
+
+#best-students {
+  text-align: center;
+  margin: 20px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+#form-requests {
+  margin: 20px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+table {
+  table-layout: auto;
+  /* Автоматический расчет ширины столбцов */
+  width: auto;
+  /* Ширина таблицы подстраивается под содержимое */
+  max-width: 100%;
+  /* Максимально не выходит за контейнер */
+  border-collapse: collapse;
+  
+}
